@@ -1,0 +1,23 @@
+{
+    "name": "Viacheslav Voiteshonok - Student Card",
+    "description": "Soulbound NFT student visit card for [Your Course]",
+    "image": "ipfs://bafybeihk73wohhb4cxqbcrttqwladlwew3mynkmht4minccattvz2d3lfa",
+    "attributes": [
+      {
+        "trait_type": "Student Name",
+        "value": "Viacheslav Voiteshonok"
+      },
+      {
+        "trait_type": "Course",
+        "value": "Crypro and Blockchain"
+      },
+      {
+        "trait_type": "Enrollment Year",
+        "value": "2022"
+      },
+      {
+        "trait_type": "NFT Type",
+        "value": "Soulbound (Non-Transferable)"
+      }
+    ]
+  }

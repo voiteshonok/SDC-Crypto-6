@@ -1,0 +1,49 @@
+{
+  "name": "Clever Foxy",
+  "description": "A cunning fox with intelligence beyond measure. Part of the Game Character Collection.",
+  "image": "ipfs://bafkreiauw7wj2gpxcsmwrseu7bzjgxe5saa42tg5g4ptsc72xm7y32wewm/foxy.png",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Red"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 80,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Strength",
+      "value": 55,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Illusions"
+    },
+    {
+      "display_type": "number",
+      "trait_type": "Generation",
+      "value": 1
+    },
+    {
+      "display_type": "date",
+      "trait_type": "Creation Date",
+      "value": 1766342704
+    }
+  ],
+  "properties": {
+    "collection": {
+      "name": "Game Character Collection",
+      "family": "Fantasy Characters"
+    }
+  }
+}

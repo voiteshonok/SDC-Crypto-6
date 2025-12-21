@@ -1,0 +1,49 @@
+{
+  "name": "Magic Kitty",
+  "description": "A magical kitty character with mysterious powers. Part of the Game Character Collection.",
+  "image": "ipfs://bafkreiaw23prxdd2jw62e2uppl2csyrouppuarefvtenra2kdtt3z56sr4/kitty.png",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Kitty"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Orange"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Strength",
+      "value": 45,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Teleportation"
+    },
+    {
+      "display_type": "number",
+      "trait_type": "Generation",
+      "value": 1
+    },
+    {
+      "display_type": "date",
+      "trait_type": "Creation Date",
+      "value": 1766342704
+    }
+  ],
+  "properties": {
+    "collection": {
+      "name": "Game Character Collection",
+      "family": "Fantasy Characters"
+    }
+  }
+}

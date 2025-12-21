@@ -1,0 +1,49 @@
+{
+  "name": "Swift Bunny",
+  "description": "A speedy bunny character that can outrun anyone. Part of the Game Character Collection.",
+  "image": "ipfs://bafkreige666n5eksk377h7ygvmisugfhpus5tktyk2fgf7vdpmtclz7udm/bunny.png",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Bunny"
+    },
+    {
+      "trait_type": "Color",
+      "value": "White"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 95,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Strength",
+      "value": 30,
+      "max_value": 100
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Super Speed"
+    },
+    {
+      "display_type": "number",
+      "trait_type": "Generation",
+      "value": 1
+    },
+    {
+      "display_type": "date",
+      "trait_type": "Creation Date",
+      "value": 1766342704
+    }
+  ],
+  "properties": {
+    "collection": {
+      "name": "Game Character Collection",
+      "family": "Fantasy Characters"
+    }
+  }
+}
